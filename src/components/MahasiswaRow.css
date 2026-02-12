@@ -1,0 +1,77 @@
+.mahasiswa-row {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    background: transparent;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+}
+
+.mahasiswa-row:hover {
+    background: rgba(255, 255, 255, 0.03);
+    padding-left: 2rem;
+}
+
+.mahasiswa-info {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    min-width: 280px;
+}
+
+.mahasiswa-avatar {
+    width: 42px;
+    height: 42px;
+    background: lightslategrey;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    box-shadow:
+        0 8px 16px -4px rgba(99, 102, 241, 0.5),
+        inset 0 0 4px rgba(255, 255, 255, 0.3);
+
+    flex-shrink: 0;
+}
+
+.mahasiswa-avatar svg {
+    width: 22px;
+    height: 22px;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.mahasiswa-name {
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: #f4f4f5;
+    letter-spacing: -0.01em;
+}
+
+.aspek-container {
+    display: flex;
+    gap: 1rem;
+    flex: 1;
+    justify-content: space-around;
+}
+
+@media (max-width: 768px) {
+    .mahasiswa-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+        padding: 1.5rem;
+    }
+
+    .aspek-container {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.75rem;
+    }
+}
